@@ -1,0 +1,13 @@
+region,year,variable,value,unit,scenario
+NSW,2025,Total Generation,195000,GWh,Central
+NSW,2030,Total Generation,210000,GWh,Central
+NSW,2040,Total Generation,255000,GWh,Central
+NSW,2050,Total Generation,290000,GWh,Central
+VIC,2025,Total Generation,165000,GWh,Central
+VIC,2030,Total Generation,178000,GWh,Central
+VIC,2040,Total Generation,220000,GWh,Central
+VIC,2050,Total Generation,260000,GWh,Central
+QLD,2025,Total Generation,175000,GWh,Central
+QLD,2030,Total Generation,190000,GWh,Central
+QLD,2040,Total Generation,240000,GWh,Central
+QLD,2050,Total Generation,280000,GWh,Central

@@ -1,0 +1,54 @@
+[
+  {
+    "id": "6a621af4e0783f9b79946873",
+    "name": "Solar PV Installation",
+    "type": "ENERGY",
+    "netGhgAbatement": 312.5,
+    "netSavings": 12500,
+    "paybackPeriod": 20,
+    "marginalAbatementCost": 360,
+    "isActive": true,
+    "targetYear": 2028,
+    "expectedEmissionReductionPct": 12.5,
+    "location": "Melbourne HQ"
+  },
+  {
+    "id": "6a621af4e0783f9b79946874",
+    "name": "Process Electrification",
+    "type": "PROCESS",
+    "netGhgAbatement": 200,
+    "netSavings": 0,
+    "paybackPeriod": null,
+    "marginalAbatementCost": 400,
+    "isActive": true,
+    "targetYear": 2027,
+    "expectedEmissionReductionPct": 5,
+    "location": "Factory A"
+  },
+  {
+    "id": "6a621af4e0783f9b79946875",
+    "name": "EV Fleet Transition",
+    "type": "TRANSPORT",
+    "netGhgAbatement": 150.5,
+    "netSavings": 0,
+    "paybackPeriod": null,
+    "marginalAbatementCost": 747.5083056478405,
+    "isActive": false,
+    "targetYear": 2030,
+    "expectedEmissionReductionPct": 4.3,
+    "location": "National Fleet"
+  },
+  {
+    "id": "6a621af5e0783f9b79946876",
+    "name": "Waste-to-Energy",
+    "type": "WASTE",
+    "netGhgAbatement": 80.5,
+    "netSavings": 0,
+    "paybackPeriod": null,
+    "marginalAbatementCost": 248.4472049689441,
+    "isActive": false,
+    "targetYear": 2029,
+    "expectedEmissionReductionPct": 2.3,
+    "location": "Factory B"
+  }
+]

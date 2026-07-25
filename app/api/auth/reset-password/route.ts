@@ -1,25 +1,32 @@
 import { NextResponse } from "next/server";
 import { users } from "@/lib/users";
-import { generateResetToken } from "@/lib/tokens";
-import { sendResetEmail } from "@/lib/email";
 
 export async function POST(req: Request) {
-  const { email } = await req.json();
+  const { token, newPassword } = await req.json();
 
-  const user = users.find((u) => u.email === email);
-
-  if (!user) {
-    return NextResponse.json({ message: "User not found" }, { status: 404 });
+  if (!token || !newPassword) {
+    return NextResponse.json(
+      { message: "Token and new password are required" },
+      { status: 400 }
+    );
   }
 
-  const token = generateResetToken();
+  const user = users.find(
+    (u) => u.resetToken === token && u.tokenExpiry !== null && u.tokenExpiry > Date.now()
+  );
 
-  user.resetToken = token;
-  user.tokenExpiry = Date.now() + 1000 * 60 * 15; // 15 min
+  if (!user) {
+    return NextResponse.json(
+      { message: "Invalid or expired reset token" },
+      { status: 400 }
+    );
+  }
 
-  const resetLink = `http://localhost:3000/reset-password?token=${token}`;
+  // Update password and clear reset fields
+  user.password = newPassword;
+  user.resetToken = null;
+  user.tokenExpiry = null;
+  user.loginAttempts = 0;
 
-  await sendResetEmail(email, resetLink);
-
-  return NextResponse.json({ message: "Reset email sent" });
+  return NextResponse.json({ message: "Password reset successful" });
 }

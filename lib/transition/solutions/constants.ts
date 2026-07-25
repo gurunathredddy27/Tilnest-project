@@ -1,0 +1,42 @@
+export const DEFAULT_MONTHS_ACTIVE = 12;
+
+export const SOLUTION_SECTORS = [
+  "Buildings & Electricity",
+  "Buildings & Industry",
+  "Buildings",
+  "Electricity & Industry",
+  "Electricity",
+  "Food, Agriculture, Land & Ocean (FALO)",
+  "FALO & Nature-Based Carbon Removal",
+  "Geoengineering",
+  "Health & Education",
+  "Industrial Carbon Removal",
+  "Industry, Materials & Waste",
+  "Nature-Based Carbon Removal",
+  "Other Energy",
+  "Transportation",
+] as const;
+
+export const SOLUTION_CLUSTERS = [
+  "Biomass Carbon Removal & Storage",
+  "Carbon Removal & Storage",
+  "Curb Growing Demands",
+  "Cut Fugitive Emissions",
+  "Electrify Vehicles",
+  "Enhance Efficiency",
+  "Fuel Switching",
+  "Improve Electrical System",
+  "Improve Materials",
+  "Improve Processes",
+  "Manipulate Biogeochemical Cycles",
+  "Methane Removal",
+  "Protect & Manage Ecosystems",
+  "Restore & Manage Ecosystems",
+  "Shift Agriculture Practices",
+  "Shift Energy Sources",
+  "Shift Production",
+  "Shift to Alternatives",
+  "Solar Radiation Management",
+  "Use Degraded Land",
+  "Use Waste as a Resource",
+] as const;

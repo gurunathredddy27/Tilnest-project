@@ -1,0 +1,4 @@
+6a621af4e0783f9b79946873|Solar PV Installation|312.5|True|2028
+6a621af4e0783f9b79946874|Process Electrification|200|True|2027
+6a621af4e0783f9b79946875|EV Fleet Transition|150.5|False|2030
+6a621af5e0783f9b79946876|Waste-to-Energy|80.5|False|2029

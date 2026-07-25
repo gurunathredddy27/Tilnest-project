@@ -25,11 +25,15 @@ export const users: User[] = [
     lockUntil: null,
     resetToken: null,
     tokenExpiry: null,
-
-
-
-
-    
+  },
+  {
+    email: "consult@gmail.com",
+    password: "con123",
+    role: "CONSULTANT",
+    loginAttempts: 0,
+    lockUntil: null,
+    resetToken: null,
+    tokenExpiry: null,
   },
 ];
 
@@ -39,8 +43,6 @@ export type User = {
   role: string;
   loginAttempts: number;
   lockUntil: number | null;
-
-  // ✅ ADD THESE
   resetToken: string | null;
   tokenExpiry: number | null;
 };

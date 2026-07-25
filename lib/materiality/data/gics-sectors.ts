@@ -1,0 +1,28 @@
+export type GICSEntry = { code: string; label: string };
+
+export const GICS_SECTORS: GICSEntry[] = [
+  { code: "101010", label: "Oil & Gas Drilling" },
+  { code: "101020", label: "Oil & Gas Equipment & Services" },
+  { code: "151010", label: "Chemicals" },
+  { code: "151030", label: "Construction Materials" },
+  { code: "151040", label: "Metals & Mining" },
+  { code: "201010", label: "Aerospace & Defense" },
+  { code: "201030", label: "Auto Components" },
+  { code: "201040", label: "Automobiles" },
+  { code: "251010", label: "Electrical Equipment" },
+  { code: "252010", label: "Industrial Machinery" },
+  { code: "301010", label: "Food & Staples Retailing" },
+  { code: "302010", label: "Beverages" },
+  { code: "302020", label: "Food Products" },
+  { code: "351010", label: "Health Care Equipment" },
+  { code: "351020", label: "Health Care Services" },
+  { code: "401010", label: "Banks" },
+  { code: "402010", label: "Insurance" },
+  { code: "451020", label: "Software" },
+  { code: "452010", label: "Semiconductors" },
+  { code: "453010", label: "Technology Hardware" },
+  { code: "501010", label: "Telecommunication Services" },
+  { code: "551010", label: "Electric Utilities" },
+  { code: "551020", label: "Gas Utilities" },
+  { code: "551030", label: "Water Utilities" },
+];

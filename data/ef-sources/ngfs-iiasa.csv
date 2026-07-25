@@ -1,0 +1,49 @@
+model,scenario,region,variable,unit,year,value
+GCAM5.3+,Net Zero 2050,World,Price|Carbon,USD/tCO2,2025,45.2
+GCAM5.3+,Net Zero 2050,World,Price|Carbon,USD/tCO2,2030,95.7
+GCAM5.3+,Net Zero 2050,World,Price|Carbon,USD/tCO2,2040,215.3
+GCAM5.3+,Net Zero 2050,World,Price|Carbon,USD/tCO2,2050,380.0
+GCAM5.3+,Net Zero 2050,World,Secondary Energy|Electricity,EJ/yr,2025,85.2
+GCAM5.3+,Net Zero 2050,World,Secondary Energy|Electricity,EJ/yr,2030,102.4
+GCAM5.3+,Net Zero 2050,World,Secondary Energy|Electricity,EJ/yr,2040,145.8
+GCAM5.3+,Net Zero 2050,World,Secondary Energy|Electricity,EJ/yr,2050,198.3
+GCAM5.3+,Net Zero 2050,World,GDP|PPP,Billion USD/yr,2025,148500
+GCAM5.3+,Net Zero 2050,World,GDP|PPP,Billion USD/yr,2030,172300
+GCAM5.3+,Net Zero 2050,World,GDP|PPP,Billion USD/yr,2040,225100
+GCAM5.3+,Net Zero 2050,World,GDP|PPP,Billion USD/yr,2050,278900
+GCAM5.3+,Net Zero 2050,World,Price|Energy,USD/GJ,2025,14.2
+GCAM5.3+,Net Zero 2050,World,Price|Energy,USD/GJ,2030,18.7
+GCAM5.3+,Net Zero 2050,World,Price|Energy,USD/GJ,2040,26.4
+GCAM5.3+,Net Zero 2050,World,Price|Energy,USD/GJ,2050,35.1
+MESSAGEix-GLOBIOM,Delayed Transition,World,Price|Carbon,USD/tCO2,2025,12.8
+MESSAGEix-GLOBIOM,Delayed Transition,World,Price|Carbon,USD/tCO2,2030,35.4
+MESSAGEix-GLOBIOM,Delayed Transition,World,Price|Carbon,USD/tCO2,2040,98.2
+MESSAGEix-GLOBIOM,Delayed Transition,World,Price|Carbon,USD/tCO2,2050,185.6
+MESSAGEix-GLOBIOM,Delayed Transition,World,Secondary Energy|Electricity,EJ/yr,2025,88.1
+MESSAGEix-GLOBIOM,Delayed Transition,World,Secondary Energy|Electricity,EJ/yr,2030,95.3
+MESSAGEix-GLOBIOM,Delayed Transition,World,Secondary Energy|Electricity,EJ/yr,2040,112.7
+MESSAGEix-GLOBIOM,Delayed Transition,World,Secondary Energy|Electricity,EJ/yr,2050,135.4
+MESSAGEix-GLOBIOM,Delayed Transition,World,GDP|PPP,Billion USD/yr,2025,146200
+MESSAGEix-GLOBIOM,Delayed Transition,World,GDP|PPP,Billion USD/yr,2030,168900
+MESSAGEix-GLOBIOM,Delayed Transition,World,GDP|PPP,Billion USD/yr,2040,215600
+MESSAGEix-GLOBIOM,Delayed Transition,World,GDP|PPP,Billion USD/yr,2050,262300
+MESSAGEix-GLOBIOM,Delayed Transition,World,Price|Energy,USD/GJ,2025,13.8
+MESSAGEix-GLOBIOM,Delayed Transition,World,Price|Energy,USD/GJ,2030,16.2
+MESSAGEix-GLOBIOM,Delayed Transition,World,Price|Energy,USD/GJ,2040,21.5
+MESSAGEix-GLOBIOM,Delayed Transition,World,Price|Energy,USD/GJ,2050,27.8
+GCAM5.3+,Current Policies,World,Price|Carbon,USD/tCO2,2025,5.1
+GCAM5.3+,Current Policies,World,Price|Carbon,USD/tCO2,2030,8.3
+GCAM5.3+,Current Policies,World,Price|Carbon,USD/tCO2,2040,15.7
+GCAM5.3+,Current Policies,World,Price|Carbon,USD/tCO2,2050,24.2
+GCAM5.3+,Current Policies,World,Secondary Energy|Electricity,EJ/yr,2025,90.5
+GCAM5.3+,Current Policies,World,Secondary Energy|Electricity,EJ/yr,2030,98.1
+GCAM5.3+,Current Policies,World,Secondary Energy|Electricity,EJ/yr,2040,115.3
+GCAM5.3+,Current Policies,World,Secondary Energy|Electricity,EJ/yr,2050,138.9
+GCAM5.3+,Current Policies,World,GDP|PPP,Billion USD/yr,2025,148500
+GCAM5.3+,Current Policies,World,GDP|PPP,Billion USD/yr,2030,172300
+GCAM5.3+,Current Policies,World,GDP|PPP,Billion USD/yr,2040,225100
+GCAM5.3+,Current Policies,World,GDP|PPP,Billion USD/yr,2050,278900
+GCAM5.3+,Current Policies,World,Price|Energy,USD/GJ,2025,12.5
+GCAM5.3+,Current Policies,World,Price|Energy,USD/GJ,2030,14.1
+GCAM5.3+,Current Policies,World,Price|Energy,USD/GJ,2040,17.8
+GCAM5.3+,Current Policies,World,Price|Energy,USD/GJ,2050,21.3

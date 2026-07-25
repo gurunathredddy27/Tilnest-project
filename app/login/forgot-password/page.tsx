@@ -17,7 +17,7 @@ export default function ForgotPassword() {
   };
 
   return (
-    <div className="flex flex-col items-center justify-center h-screen">
+    <div className="flex flex-col text-black items-center justify-center h-screen">
       <input
         type="email"
         placeholder="Enter email"
